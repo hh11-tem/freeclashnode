@@ -125,11 +125,9 @@
         "auto",
         "direct",
         "🇺🇸_US_美国_IPV4",
-        "🇸🇬_SG_新加坡_IPV4",
-        "🇸🇬_SG_新加坡_IPV4 (2)",
+        "🇹🇼_TW_台湾_IPV4",
         "🇦🇪_AE_阿拉伯联合酋长国->🇩🇪_DE_德国_IPV4",
         "🇫🇷_FR_法国_IPV6",
-        "🇹🇼_TW_台湾_IPV4",
         "🇭🇰_HK_香港_IPV4",
         "🇹🇼_TW_台湾_IPV4 (2)",
         "🇭🇰_HK_香港_IPV4 (2)",
@@ -137,23 +135,21 @@
         "🇺🇸_US_美国_IPV4 (3)",
         "🇺🇸_US_美国_IPV4 (4)",
         "🇺🇸 机场推荐:dafei.de 美国 26_IPV4",
-        "🇯🇵_JP_日本_IPV4",
-        "🇯🇵_JP_日本_IPV4 (2)",
         "🇫🇷_FR_法国_IPV4",
-        "🇸🇬_SG_新加坡_IPV4 (3)",
-        "🇺🇸_US_美国_IPV4 (5)",
-        "🇺🇸_US_美国_IPV4 (6)",
         "🇺🇸 机场推荐:dafei.de 美国 89_IPV4",
-        "🇺🇸_US_美国_IPV4 (7)",
+        "🇺🇸_US_美国_IPV4 (5)",
         "@DeltaKroneckerGithub_3021_IPV4",
-        "🇺🇸 机场推荐:dafei.de 美国 15_IPV4",
         "🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4",
         "🇮🇹_IT_意大利_IPV4",
         "🇮🇹_IT_意大利_IPV4 (2)",
         "🇮🇹_IT_意大利_IPV4 (3)",
         "🇮🇹_IT_意大利_IPV4 (4)",
         "🇮🇹_IT_意大利_IPV4 (5)",
-        "🇮🇹_IT_意大利_IPV4 (6)"
+        "🇮🇹_IT_意大利_IPV4 (6)",
+        "🇮🇹_IT_意大利_IPV4 (7)",
+        "🇮🇹_IT_意大利_IPV4 (8)",
+        "🇮🇹_IT_意大利_IPV4 (9)",
+        "🇮🇹_IT_意大利_IPV4 (10)"
       ]
     },
     {
@@ -376,17 +372,14 @@
       "tag": "Singapore",
       "type": "selector",
       "outbounds": [
-        "🇸🇬_SG_新加坡_IPV4",
-        "🇸🇬_SG_新加坡_IPV4 (2)",
-        "🇸🇬_SG_新加坡_IPV4 (3)"
+        "🇺🇸_US_美国_IPV4"
       ]
     },
     {
       "tag": "Japan",
       "type": "selector",
       "outbounds": [
-        "🇯🇵_JP_日本_IPV4",
-        "🇯🇵_JP_日本_IPV4 (2)"
+        "🇺🇸_US_美国_IPV4"
       ]
     },
     {
@@ -398,11 +391,8 @@
         "🇺🇸_US_美国_IPV4 (3)",
         "🇺🇸_US_美国_IPV4 (4)",
         "🇺🇸 机场推荐:dafei.de 美国 26_IPV4",
-        "🇺🇸_US_美国_IPV4 (5)",
-        "🇺🇸_US_美国_IPV4 (6)",
         "🇺🇸 机场推荐:dafei.de 美国 89_IPV4",
-        "🇺🇸_US_美国_IPV4 (7)",
-        "🇺🇸 机场推荐:dafei.de 美国 15_IPV4",
+        "🇺🇸_US_美国_IPV4 (5)",
         "🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4"
       ]
     },
@@ -419,7 +409,11 @@
         "🇮🇹_IT_意大利_IPV4 (3)",
         "🇮🇹_IT_意大利_IPV4 (4)",
         "🇮🇹_IT_意大利_IPV4 (5)",
-        "🇮🇹_IT_意大利_IPV4 (6)"
+        "🇮🇹_IT_意大利_IPV4 (6)",
+        "🇮🇹_IT_意大利_IPV4 (7)",
+        "🇮🇹_IT_意大利_IPV4 (8)",
+        "🇮🇹_IT_意大利_IPV4 (9)",
+        "🇮🇹_IT_意大利_IPV4 (10)"
       ]
     },
     {
@@ -427,11 +421,9 @@
       "type": "urltest",
       "outbounds": [
         "🇺🇸_US_美国_IPV4",
-        "🇸🇬_SG_新加坡_IPV4",
-        "🇸🇬_SG_新加坡_IPV4 (2)",
+        "🇹🇼_TW_台湾_IPV4",
         "🇦🇪_AE_阿拉伯联合酋长国->🇩🇪_DE_德国_IPV4",
         "🇫🇷_FR_法国_IPV6",
-        "🇹🇼_TW_台湾_IPV4",
         "🇭🇰_HK_香港_IPV4",
         "🇹🇼_TW_台湾_IPV4 (2)",
         "🇭🇰_HK_香港_IPV4 (2)",
@@ -439,23 +431,21 @@
         "🇺🇸_US_美国_IPV4 (3)",
         "🇺🇸_US_美国_IPV4 (4)",
         "🇺🇸 机场推荐:dafei.de 美国 26_IPV4",
-        "🇯🇵_JP_日本_IPV4",
-        "🇯🇵_JP_日本_IPV4 (2)",
         "🇫🇷_FR_法国_IPV4",
-        "🇸🇬_SG_新加坡_IPV4 (3)",
-        "🇺🇸_US_美国_IPV4 (5)",
-        "🇺🇸_US_美国_IPV4 (6)",
         "🇺🇸 机场推荐:dafei.de 美国 89_IPV4",
-        "🇺🇸_US_美国_IPV4 (7)",
+        "🇺🇸_US_美国_IPV4 (5)",
         "@DeltaKroneckerGithub_3021_IPV4",
-        "🇺🇸 机场推荐:dafei.de 美国 15_IPV4",
         "🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4",
         "🇮🇹_IT_意大利_IPV4",
         "🇮🇹_IT_意大利_IPV4 (2)",
         "🇮🇹_IT_意大利_IPV4 (3)",
         "🇮🇹_IT_意大利_IPV4 (4)",
         "🇮🇹_IT_意大利_IPV4 (5)",
-        "🇮🇹_IT_意大利_IPV4 (6)"
+        "🇮🇹_IT_意大利_IPV4 (6)",
+        "🇮🇹_IT_意大利_IPV4 (7)",
+        "🇮🇹_IT_意大利_IPV4 (8)",
+        "🇮🇹_IT_意大利_IPV4 (9)",
+        "🇮🇹_IT_意大利_IPV4 (10)"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "10m",
@@ -483,58 +473,18 @@
       "down_mbps": 20
     },
     {
-      "type": "vless",
-      "tag": "🇸🇬_SG_新加坡_IPV4",
-      "server": "149.28.152.20",
+      "type": "anytls",
+      "tag": "🇹🇼_TW_台湾_IPV4",
+      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
       "server_port": 443,
-      "uuid": "e17ca473-bd02-4fe6-873f-5866d729b0a3",
+      "password": "0324fbc29561",
       "tls": {
         "enabled": true,
-        "server_name": "itunes.apple.com",
-        "insecure": false,
+        "server_name": "px.ads.linkedin.com",
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "sli7AT0WEhYMVMARhHh-ZQMK7zHHn0cGsxw2gPhoBis",
-          "short_id": "107ff148"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇬_SG_新加坡_IPV4 (2)",
-      "server": "139.180.215.25",
-      "server_port": 443,
-      "uuid": "bbc20d3e-0391-48f1-ad72-90a6802f728e",
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "ybu5pFdSV23WsnMNhbpa8TwV6TJd6NLZ6HX-ggww61A",
-          "short_id": "83f673ba"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "itunes.apple.com"
         }
       }
     },
@@ -563,22 +513,6 @@
         "alpn": [
           "h3"
         ]
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇹🇼_TW_台湾_IPV4",
-      "server": "a54ge.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
       }
     },
     {
@@ -693,62 +627,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇯🇵_JP_日本_IPV4",
-      "server": "149.28.29.156",
-      "server_port": 443,
-      "uuid": "aa1a9052-720f-4bb0-92be-21b6baf9f386",
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "qgCGmxD1lyAEIGZVEk4buAMGcvGvHLl9wGxPQlHCYX0",
-          "short_id": "e535df57"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵_JP_日本_IPV4 (2)",
-      "server": "198.13.53.39",
-      "server_port": 443,
-      "uuid": "8f21c635-ef0a-4b05-8356-f44d463b6e34",
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "xxPVgbxguyYuVIml6Eh6ZGcDLO1z0OWKZXfDdUGFv1k",
-          "short_id": "7a7cc838"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      }
-    },
-    {
       "type": "hysteria",
       "tag": "🇫🇷_FR_法国_IPV4",
       "server": "62.210.124.132",
@@ -764,74 +642,6 @@
       },
       "up_mbps": 11,
       "down_mbps": 55
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇬_SG_新加坡_IPV4 (3)",
-      "server": "139.180.221.53",
-      "server_port": 443,
-      "uuid": "2b30d0df-6ebe-4aed-9bad-b7c554e35e1d",
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "plfXwkb-ewI6iibJBTRmPnf8eqPId1BfdArMIm3_mB4",
-          "short_id": "2f6f6f87"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸_US_美国_IPV4 (5)",
-      "server": "172.236.241.130",
-      "server_port": 443,
-      "uuid": "21117a67-21c2-4e2a-ba8f-bc49e23b0ae8",
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs",
-          "short_id": "51ecfe9e"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇺🇸_US_美国_IPV4 (6)",
-      "server": "starlink-ft.251313.xyz",
-      "server_port": 443,
-      "password": "https://xship.2fa.cat",
-      "tls": {
-        "enabled": true,
-        "server_name": "xship.top",
-        "insecure": true
-      }
     },
     {
       "type": "vmess",
@@ -859,7 +669,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇺🇸_US_美国_IPV4 (7)",
+      "tag": "🇺🇸_US_美国_IPV4 (5)",
       "server": "104.18.42.163",
       "server_port": 443,
       "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
@@ -892,30 +702,6 @@
       "tls": {
         "enabled": true,
         "server_name": "guanwang.awsno.com"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/hls/cctv5phd.m3u8",
-        "headers": {
-          "Host": "guanwang.awsno.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇺🇸 机场推荐:dafei.de 美国 15_IPV4",
-      "server": "172.67.190.164",
-      "server_port": 443,
-      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "guanwang.awsno.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
       },
       "transport": {
         "type": "ws",
@@ -981,6 +767,38 @@
       "type": "shadowsocks",
       "tag": "🇮🇹_IT_意大利_IPV4 (6)",
       "server": "202.50.253.54",
+      "server_port": 19999,
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "method": "aes-256-gcm"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹_IT_意大利_IPV4 (7)",
+      "server": "202.50.253.45",
+      "server_port": 19999,
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "method": "aes-256-gcm"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹_IT_意大利_IPV4 (8)",
+      "server": "202.50.253.99",
+      "server_port": 19999,
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "method": "aes-256-gcm"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹_IT_意大利_IPV4 (9)",
+      "server": "202.50.253.81",
+      "server_port": 19999,
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "method": "aes-256-gcm"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹_IT_意大利_IPV4 (10)",
+      "server": "202.50.253.72",
       "server_port": 19999,
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "method": "aes-256-gcm"

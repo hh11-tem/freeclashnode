@@ -134,23 +134,12 @@
         "🇺🇸_US_美国_IPV4 (6)",
         "🇺🇸_US_美国_IPV4 (7)",
         "🇫🇷_FR_法国_IPV4",
+        "🇮🇹_IT_意大利_IPV4 (3)",
         "🇵🇱_PL_波兰_IPV4",
         "🇨🇦_CA_加拿大_IPV4",
         "🇨🇦_CA_加拿大_IPV4 (2)",
         "🇨🇦_CA_加拿大_IPV4 (3)",
-        "🇨🇦_CA_加拿大_IPV4 (4)",
-        "🇨🇦_CA_加拿大_IPV4 (5)",
-        "🇨🇦_CA_加拿大_IPV4 (6)",
-        "🇨🇦_CA_加拿大_IPV4 (7)",
-        "🇨🇦_CA_加拿大_IPV4 (8)",
-        "🇨🇦_CA_加拿大_IPV4 (9)",
-        "🇭🇰_HK_香港_IPV4",
-        "🇭🇰_HK_香港_IPV4 (2)",
-        "🇭🇰_HK_香港_IPV4 (3)",
-        "🇫🇷_FR_法国_IPV6",
-        "🏁RELAY-104.21.0.1-1105_IPV4",
-        "🇺🇸_US_美国_IPV4 (8)",
-        "@Shh_Proxy-New⁷_IPV4"
+        "🇳🇱_NL_荷兰_IPV4"
       ]
     },
     {
@@ -356,9 +345,7 @@
       "tag": "HongKong",
       "type": "selector",
       "outbounds": [
-        "🇭🇰_HK_香港_IPV4",
-        "🇭🇰_HK_香港_IPV4 (2)",
-        "🇭🇰_HK_香港_IPV4 (3)"
+        "🇮🇹_IT_意大利_IPV4"
       ]
     },
     {
@@ -392,8 +379,7 @@
         "🇺🇸_US_美国_IPV4 (4)",
         "🇺🇸_US_美国_IPV4 (5)",
         "🇺🇸_US_美国_IPV4 (6)",
-        "🇺🇸_US_美国_IPV4 (7)",
-        "🇺🇸_US_美国_IPV4 (8)"
+        "🇺🇸_US_美国_IPV4 (7)"
       ]
     },
     {
@@ -403,19 +389,12 @@
         "🇮🇹_IT_意大利_IPV4",
         "🇮🇹_IT_意大利_IPV4 (2)",
         "🇫🇷_FR_法国_IPV4",
+        "🇮🇹_IT_意大利_IPV4 (3)",
         "🇵🇱_PL_波兰_IPV4",
         "🇨🇦_CA_加拿大_IPV4",
         "🇨🇦_CA_加拿大_IPV4 (2)",
         "🇨🇦_CA_加拿大_IPV4 (3)",
-        "🇨🇦_CA_加拿大_IPV4 (4)",
-        "🇨🇦_CA_加拿大_IPV4 (5)",
-        "🇨🇦_CA_加拿大_IPV4 (6)",
-        "🇨🇦_CA_加拿大_IPV4 (7)",
-        "🇨🇦_CA_加拿大_IPV4 (8)",
-        "🇨🇦_CA_加拿大_IPV4 (9)",
-        "🇫🇷_FR_法国_IPV6",
-        "🏁RELAY-104.21.0.1-1105_IPV4",
-        "@Shh_Proxy-New⁷_IPV4"
+        "🇳🇱_NL_荷兰_IPV4"
       ]
     },
     {
@@ -432,23 +411,12 @@
         "🇺🇸_US_美国_IPV4 (6)",
         "🇺🇸_US_美国_IPV4 (7)",
         "🇫🇷_FR_法国_IPV4",
+        "🇮🇹_IT_意大利_IPV4 (3)",
         "🇵🇱_PL_波兰_IPV4",
         "🇨🇦_CA_加拿大_IPV4",
         "🇨🇦_CA_加拿大_IPV4 (2)",
         "🇨🇦_CA_加拿大_IPV4 (3)",
-        "🇨🇦_CA_加拿大_IPV4 (4)",
-        "🇨🇦_CA_加拿大_IPV4 (5)",
-        "🇨🇦_CA_加拿大_IPV4 (6)",
-        "🇨🇦_CA_加拿大_IPV4 (7)",
-        "🇨🇦_CA_加拿大_IPV4 (8)",
-        "🇨🇦_CA_加拿大_IPV4 (9)",
-        "🇭🇰_HK_香港_IPV4",
-        "🇭🇰_HK_香港_IPV4 (2)",
-        "🇭🇰_HK_香港_IPV4 (3)",
-        "🇫🇷_FR_法国_IPV6",
-        "🏁RELAY-104.21.0.1-1105_IPV4",
-        "🇺🇸_US_美国_IPV4 (8)",
-        "@Shh_Proxy-New⁷_IPV4"
+        "🇳🇱_NL_荷兰_IPV4"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "10m",
@@ -611,6 +579,14 @@
       "down_mbps": 55
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇮🇹_IT_意大利_IPV4 (3)",
+      "server": "202.50.253.90",
+      "server_port": 19999,
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "method": "aes-256-gcm"
+    },
+    {
       "type": "vless",
       "tag": "🇵🇱_PL_波兰_IPV4",
       "server": "199.19.77.87",
@@ -638,7 +614,7 @@
     {
       "type": "vmess",
       "tag": "🇨🇦_CA_加拿大_IPV4",
-      "server": "178.93.212.105",
+      "server": "178.93.212.24",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alter_id": 0,
@@ -651,7 +627,7 @@
     {
       "type": "vmess",
       "tag": "🇨🇦_CA_加拿大_IPV4 (2)",
-      "server": "178.93.212.141",
+      "server": "178.93.212.114",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alter_id": 0,
@@ -664,20 +640,7 @@
     {
       "type": "vmess",
       "tag": "🇨🇦_CA_加拿大_IPV4 (3)",
-      "server": "178.93.212.161",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇦_CA_加拿大_IPV4 (4)",
-      "server": "178.93.212.168",
+      "server": "178.93.212.105",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alter_id": 0,
@@ -689,121 +652,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇨🇦_CA_加拿大_IPV4 (5)",
-      "server": "178.93.212.125",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇦_CA_加拿大_IPV4 (6)",
-      "server": "178.93.212.98",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇦_CA_加拿大_IPV4 (7)",
-      "server": "178.93.212.195",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇦_CA_加拿大_IPV4 (8)",
-      "server": "178.93.212.69",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇦_CA_加拿大_IPV4 (9)",
-      "server": "178.93.212.51",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇭🇰_HK_香港_IPV4",
-      "server": "h1.woyaosongwaimai.top",
-      "server_port": 55014,
-      "password": "c06066fd-e1d4-4bbc-9b7d-b8933d7476c5",
-      "tls": {
-        "enabled": true,
-        "server_name": "atlkr1.jueduibupao.top",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇭🇰_HK_香港_IPV4 (2)",
-      "server": "h1.woyaosongwaimai.top",
-      "server_port": 55004,
-      "password": "c06066fd-e1d4-4bbc-9b7d-b8933d7476c5",
-      "tls": {
-        "enabled": true,
-        "server_name": "atljp1.jueduibupao.top",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇭🇰_HK_香港_IPV4 (3)",
-      "server": "h1.woyaosongwaimai.top",
-      "server_port": 55102,
-      "password": "c06066fd-e1d4-4bbc-9b7d-b8933d7476c5",
-      "tls": {
-        "enabled": true,
-        "server_name": "atlhk2.jueduibupao.top",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇫🇷_FR_法国_IPV6",
-      "server": "2001:bc8:32d7:17b::5",
-      "server_port": 22000,
-      "password": "dongtaiwang.com",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.microsoft.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🏁RELAY-104.21.0.1-1105_IPV4",
-      "server": "104.21.0.1",
+      "tag": "🇳🇱_NL_荷兰_IPV4",
+      "server": "45.131.4.255",
       "server_port": 8443,
       "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
       "alter_id": 0,
@@ -817,55 +667,6 @@
         "path": "/lMnsZUN4/",
         "headers": {
           "Host": "v2ray1.dozapp.xyz"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸_US_美国_IPV4 (8)",
-      "server": "144.202.123.69",
-      "server_port": 443,
-      "uuid": "0c492b73-98de-4ad2-bbe9-eb25661d17ac",
-      "tls": {
-        "enabled": true,
-        "server_name": "byyzz.pages.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?proxyip=proxyip.oracle.cmliussss.net",
-        "headers": {
-          "Host": "byyzz.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "@Shh_Proxy-New⁷_IPV4",
-      "server": "188.114.97.0",
-      "server_port": 443,
-      "password": "e7TTceggMwUMg+aFN:F4",
-      "tls": {
-        "enabled": true,
-        "server_name": "Apkd964o1oghltGhhT0L0oF.PAGEs.DeV",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/tr/K6yFgCX8e93ySqOO4K?ed=2560",
-        "headers": {
-          "Host": "apkd964o1oghltghht0l0of.pages.dev"
         }
       }
     }

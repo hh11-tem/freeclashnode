@@ -125,35 +125,35 @@
         "auto",
         "direct",
         "🇯🇵_JP_日本->🇺🇸_US_美国_IPV4",
+        "🇨🇭_CH_瑞士_IPV4",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (2)",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (3)",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (4)",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (5)",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (6)",
+        "🇩🇪_DE_德国_IPV4",
+        "🇧🇪_BE_比利时_IPV4",
+        "🇩🇪_DE_德国_IPV4 (2)",
+        "🇯🇵_JP_日本->🇺🇸_US_美国_IPV4 (2)",
         "🇧🇷_BR_巴西_IPV4",
         "🇧🇷_BR_巴西_IPV4 (2)",
         "🇧🇷_BR_巴西_IPV4 (3)",
         "🇧🇷_BR_巴西_IPV4 (4)",
         "🇬🇧_GB_英国->🇩🇪_DE_德国_IPV4",
-        "🇩🇪_DE_德国_IPV4",
+        "🇩🇪_DE_德国_IPV4 (3)",
         "🇧🇷_BR_巴西_IPV4 (5)",
         "🇰🇿_KZ_哈萨克斯坦_IPV4",
         "🇮🇳_IN_印度_IPV4",
-        "🇩🇪_DE_德国_IPV4 (2)",
-        "🇩🇪_DE_德国_IPV4 (3)",
+        "🇩🇪_DE_德国_IPV4 (4)",
+        "🇩🇪_DE_德国_IPV4 (5)",
         "🇧🇷_BR_巴西_IPV4 (6)",
         "🇧🇷_BR_巴西_IPV4 (7)",
         "🇧🇷_BR_巴西_IPV4 (8)",
-        "🇩🇪_DE_德国_IPV4 (4)",
+        "🇩🇪_DE_德国_IPV4 (6)",
         "🇷🇺_RU_俄罗斯->🇩🇪_DE_德国_IPV4",
         "🇮🇹_IT_意大利_IPV4",
-        "🇩🇪_DE_德国_IPV4 (5)",
-        "🇩🇪_DE_德国_IPV4 (6)",
-        "🇧🇷_BR_巴西_IPV4 (9)",
-        "🇧🇷_BR_巴西_IPV4 (10)",
-        "🇧🇷_BR_巴西_IPV4 (11)",
-        "🇩🇪_DE_德国_IPV4 (7)",
-        "🇧🇷_BR_巴西_IPV4 (12)",
-        "🇧🇷_BR_巴西_IPV4 (13)",
-        "🇲🇽_MX_墨西哥_IPV4",
-        "🇧🇷_BR_巴西_IPV4 (14)",
-        "🇧🇷_BR_巴西_IPV4 (15)",
-        "🇧🇷_BR_巴西_IPV4 (16)"
+        "🇩🇪_DE_德国_IPV4 (7)"
       ]
     },
     {
@@ -380,49 +380,50 @@
       "tag": "Japan",
       "type": "selector",
       "outbounds": [
-        "🇯🇵_JP_日本->🇺🇸_US_美国_IPV4"
+        "🇯🇵_JP_日本->🇺🇸_US_美国_IPV4",
+        "🇯🇵_JP_日本->🇺🇸_US_美国_IPV4 (2)"
       ]
     },
     {
       "tag": "America",
       "type": "selector",
       "outbounds": [
-        "🇯🇵_JP_日本->🇺🇸_US_美国_IPV4"
+        "🇯🇵_JP_日本->🇺🇸_US_美国_IPV4",
+        "🇯🇵_JP_日本->🇺🇸_US_美国_IPV4 (2)"
       ]
     },
     {
       "tag": "Others",
       "type": "selector",
       "outbounds": [
+        "🇨🇭_CH_瑞士_IPV4",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (2)",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (3)",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (4)",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (5)",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (6)",
+        "🇩🇪_DE_德国_IPV4",
+        "🇧🇪_BE_比利时_IPV4",
+        "🇩🇪_DE_德国_IPV4 (2)",
         "🇧🇷_BR_巴西_IPV4",
         "🇧🇷_BR_巴西_IPV4 (2)",
         "🇧🇷_BR_巴西_IPV4 (3)",
         "🇧🇷_BR_巴西_IPV4 (4)",
         "🇬🇧_GB_英国->🇩🇪_DE_德国_IPV4",
-        "🇩🇪_DE_德国_IPV4",
+        "🇩🇪_DE_德国_IPV4 (3)",
         "🇧🇷_BR_巴西_IPV4 (5)",
         "🇰🇿_KZ_哈萨克斯坦_IPV4",
         "🇮🇳_IN_印度_IPV4",
-        "🇩🇪_DE_德国_IPV4 (2)",
-        "🇩🇪_DE_德国_IPV4 (3)",
+        "🇩🇪_DE_德国_IPV4 (4)",
+        "🇩🇪_DE_德国_IPV4 (5)",
         "🇧🇷_BR_巴西_IPV4 (6)",
         "🇧🇷_BR_巴西_IPV4 (7)",
         "🇧🇷_BR_巴西_IPV4 (8)",
-        "🇩🇪_DE_德国_IPV4 (4)",
+        "🇩🇪_DE_德国_IPV4 (6)",
         "🇷🇺_RU_俄罗斯->🇩🇪_DE_德国_IPV4",
         "🇮🇹_IT_意大利_IPV4",
-        "🇩🇪_DE_德国_IPV4 (5)",
-        "🇩🇪_DE_德国_IPV4 (6)",
-        "🇧🇷_BR_巴西_IPV4 (9)",
-        "🇧🇷_BR_巴西_IPV4 (10)",
-        "🇧🇷_BR_巴西_IPV4 (11)",
-        "🇩🇪_DE_德国_IPV4 (7)",
-        "🇧🇷_BR_巴西_IPV4 (12)",
-        "🇧🇷_BR_巴西_IPV4 (13)",
-        "🇲🇽_MX_墨西哥_IPV4",
-        "🇧🇷_BR_巴西_IPV4 (14)",
-        "🇧🇷_BR_巴西_IPV4 (15)",
-        "🇧🇷_BR_巴西_IPV4 (16)"
+        "🇩🇪_DE_德国_IPV4 (7)"
       ]
     },
     {
@@ -430,35 +431,35 @@
       "type": "urltest",
       "outbounds": [
         "🇯🇵_JP_日本->🇺🇸_US_美国_IPV4",
+        "🇨🇭_CH_瑞士_IPV4",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (2)",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (3)",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (4)",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (5)",
+        "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (6)",
+        "🇩🇪_DE_德国_IPV4",
+        "🇧🇪_BE_比利时_IPV4",
+        "🇩🇪_DE_德国_IPV4 (2)",
+        "🇯🇵_JP_日本->🇺🇸_US_美国_IPV4 (2)",
         "🇧🇷_BR_巴西_IPV4",
         "🇧🇷_BR_巴西_IPV4 (2)",
         "🇧🇷_BR_巴西_IPV4 (3)",
         "🇧🇷_BR_巴西_IPV4 (4)",
         "🇬🇧_GB_英国->🇩🇪_DE_德国_IPV4",
-        "🇩🇪_DE_德国_IPV4",
+        "🇩🇪_DE_德国_IPV4 (3)",
         "🇧🇷_BR_巴西_IPV4 (5)",
         "🇰🇿_KZ_哈萨克斯坦_IPV4",
         "🇮🇳_IN_印度_IPV4",
-        "🇩🇪_DE_德国_IPV4 (2)",
-        "🇩🇪_DE_德国_IPV4 (3)",
+        "🇩🇪_DE_德国_IPV4 (4)",
+        "🇩🇪_DE_德国_IPV4 (5)",
         "🇧🇷_BR_巴西_IPV4 (6)",
         "🇧🇷_BR_巴西_IPV4 (7)",
         "🇧🇷_BR_巴西_IPV4 (8)",
-        "🇩🇪_DE_德国_IPV4 (4)",
+        "🇩🇪_DE_德国_IPV4 (6)",
         "🇷🇺_RU_俄罗斯->🇩🇪_DE_德国_IPV4",
         "🇮🇹_IT_意大利_IPV4",
-        "🇩🇪_DE_德国_IPV4 (5)",
-        "🇩🇪_DE_德国_IPV4 (6)",
-        "🇧🇷_BR_巴西_IPV4 (9)",
-        "🇧🇷_BR_巴西_IPV4 (10)",
-        "🇧🇷_BR_巴西_IPV4 (11)",
-        "🇩🇪_DE_德国_IPV4 (7)",
-        "🇧🇷_BR_巴西_IPV4 (12)",
-        "🇧🇷_BR_巴西_IPV4 (13)",
-        "🇲🇽_MX_墨西哥_IPV4",
-        "🇧🇷_BR_巴西_IPV4 (14)",
-        "🇧🇷_BR_巴西_IPV4 (15)",
-        "🇧🇷_BR_巴西_IPV4 (16)"
+        "🇩🇪_DE_德国_IPV4 (7)"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "10m",
@@ -471,6 +472,137 @@
     {
       "type": "vless",
       "tag": "🇯🇵_JP_日本->🇺🇸_US_美国_IPV4",
+      "server": "imaginary-warren.video-streams.org",
+      "server_port": 443,
+      "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
+      "tls": {
+        "enabled": true,
+        "server_name": "imaginary-warren.video-streams.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "imaginary-warren.video-streams.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇭_CH_瑞士_IPV4",
+      "server": "178.83.209.160",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4",
+      "server": "54.247.58.183",
+      "server_port": 443,
+      "password": "sn22ZpLdbNkpTTfWj418KPWsZlJeQvEwZ8jMQLRfFEU=",
+      "method": "2022-blake3-chacha20-poly1305"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (2)",
+      "server": "34.243.27.88",
+      "server_port": 443,
+      "password": "b30VZLo90J6k5yvdNrJEWuMEWLx7BieBt304aI9mTyo=",
+      "method": "2022-blake3-chacha20-poly1305"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (3)",
+      "server": "34.241.106.94",
+      "server_port": 443,
+      "password": "X3BKGcxUgHYKThDsyocjD2kSDROVnl2/RH69/uzLH58=",
+      "method": "2022-blake3-chacha20-poly1305"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (4)",
+      "server": "52.31.255.135",
+      "server_port": 443,
+      "password": "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=",
+      "method": "2022-blake3-chacha20-poly1305"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (5)",
+      "server": "108.131.254.105",
+      "server_port": 443,
+      "password": "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=",
+      "method": "2022-blake3-chacha20-poly1305"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇪_IE_爱尔兰->🇩🇪_DE_德国_IPV4 (6)",
+      "server": "108.130.116.227",
+      "server_port": 443,
+      "password": "JT2I/ehYTjSdyuy6FCYeoGStYCLm9npTQhgTZnpOqRw=",
+      "method": "2022-blake3-chacha20-poly1305"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪_DE_德国_IPV4",
+      "server": "8.220.81.25",
+      "server_port": 443,
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+      "method": "2022-blake3-chacha20-poly1305"
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇪_BE_比利时_IPV4",
+      "server": "82.152.192.192",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪_DE_德国_IPV4 (2)",
+      "server": "47.91.73.73",
+      "server_port": 443,
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+      "method": "2022-blake3-chacha20-poly1305"
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵_JP_日本->🇺🇸_US_美国_IPV4 (2)",
       "server": "piracy-android.video-streams.org",
       "server_port": 443,
       "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
@@ -570,7 +702,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇩🇪_DE_德国_IPV4",
+      "tag": "🇩🇪_DE_德国_IPV4 (3)",
       "server": "64.204.147.251",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -644,7 +776,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪_DE_德国_IPV4 (2)",
+      "tag": "🇩🇪_DE_德国_IPV4 (4)",
       "server": "64.204.147.90",
       "server_port": 19999,
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
@@ -652,7 +784,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪_DE_德国_IPV4 (3)",
+      "tag": "🇩🇪_DE_德国_IPV4 (5)",
       "server": "64.204.147.216",
       "server_port": 19999,
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
@@ -684,7 +816,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇩🇪_DE_德国_IPV4 (4)",
+      "tag": "🇩🇪_DE_德国_IPV4 (6)",
       "server": "64.204.147.69",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -718,169 +850,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇩🇪_DE_德国_IPV4 (5)",
-      "server": "64.204.147.53",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇩🇪_DE_德国_IPV4 (6)",
-      "server": "64.204.147.89",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇷_BR_巴西_IPV4 (9)",
-      "server": "151.244.213.51",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇷_BR_巴西_IPV4 (10)",
-      "server": "151.244.213.42",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇷_BR_巴西_IPV4 (11)",
-      "server": "151.244.213.24",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "🇩🇪_DE_德国_IPV4 (7)",
-      "server": "64.204.147.161",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇷_BR_巴西_IPV4 (12)",
-      "server": "151.244.213.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇷_BR_巴西_IPV4 (13)",
-      "server": "151.244.213.52",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇲🇽_MX_墨西哥_IPV4",
-      "server": "151.242.20.26",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇷_BR_巴西_IPV4 (14)",
-      "server": "151.244.213.60",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇷_BR_巴西_IPV4 (15)",
-      "server": "151.244.213.26",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alter_id": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇷_BR_巴西_IPV4 (16)",
-      "server": "151.244.213.35",
+      "server": "64.204.147.53",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alter_id": 0,
